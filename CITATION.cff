@@ -1,0 +1,10 @@
+﻿cff-version: 1.2.0
+message: "If you use BW-2DPACK-PRISM, its benchmarks, or its verified 2D packing certificates, please cite this work."
+title: "BW-2DPACK-PRISM: Self-Incumbent Capped MaxRects/Skyline Overflow-Energy Descent for 2D Orthogonal Strip and Bin Packing"
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+date-released: "2026-12-26"
+license: CC-BY-4.0
+url: "https://github.com/c1theo/BW-2DPACK-PRISM"
